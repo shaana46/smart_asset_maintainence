@@ -14,6 +14,4 @@ const partSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-partSchema.index({ sku: 1 });
-
 module.exports = mongoose.model("Part", partSchema);
